@@ -1,0 +1,13 @@
+{
+	"autodeskProduct": "Fusion360",
+	"type": "addin",
+	"id": "6888fd58-02af-46e2-a81b-39202baea48a",
+	"author": "",
+	"description": {
+		"": "Cuts a grid of hexagon holes through selected flat or cylindrical walls, keeping a solid margin along the edges."
+	},
+	"version": "0.1.0",
+	"runOnStartup": true,
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
