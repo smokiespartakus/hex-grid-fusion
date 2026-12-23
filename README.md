@@ -1,5 +1,7 @@
 # Hex Grid for Fusion
 
+**DISLAIMER: Pure AI slop**
+
 A Fusion add-in that cuts a grid of hexagon holes through the walls you select. Every edge of a face keeps a solid margin, and hexagons that don't fit whole are trimmed to the margin.
 
 ## Installation
